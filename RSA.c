@@ -8,6 +8,8 @@ int choose_e(int phi);
 int mod_inverse(int e, int phi);
 long long modExp(long long base, long long exp, long long mod);
 
+//Basic RSA Implementation
+
 //ENCRYPTING ONLY NUMBERS
 
 /*int main(){             
